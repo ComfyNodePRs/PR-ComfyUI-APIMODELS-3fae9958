@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-apimodels"
+description = "All-in-one zero-VRAM ComfyUI custom nodes for Kling 4.5 ($0.042/s promo), PixVerse V7 (60s 2K), HappyWan (Wan 4.0 45s), Seedance 2.5/2.6, Wan 3.0 Spicy (relaxed moderation fallback), and Nano Banana 3 (8K RGBA & layers) on one API key."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/apimodels/ComfyUI-APIMODELS"
+Documentation = "https://apimodels.app/docs"
+Homepage = "https://apimodels.app"
+
+[tool.comfy]
+PublisherId = "apimodels"
+DisplayName = "ComfyUI-APIMODELS (Kling 4.5, PixVerse V7, HappyWan, Seedance, Wan Spicy & Nano Banana 3)"
+Icon = "https://apimodels.app/icon.png"

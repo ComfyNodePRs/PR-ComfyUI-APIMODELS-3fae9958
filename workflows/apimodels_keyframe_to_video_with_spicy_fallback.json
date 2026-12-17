@@ -1,0 +1,72 @@
+{
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "APIMODELSKeyframeImageNode",
+      "pos": [80, 140],
+      "size": [380, 260],
+      "outputs": [
+        { "name": "image", "type": "IMAGE", "links": [1] },
+        { "name": "image_url", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": null }
+      ],
+      "widgets_values": [
+        "nano-banana-3",
+        "2D Japanese anime character sheet, silver-haired samurai in dark crimson coat on rain-lit rooftop, clean cel shading.",
+        "2K",
+        "16:9",
+        ""
+      ]
+    },
+    {
+      "id": 2,
+      "type": "APIMODELSUnifiedVideoNode",
+      "pos": [520, 140],
+      "size": [440, 340],
+      "inputs": [
+        { "name": "first_frame", "type": "IMAGE", "link": 1 }
+      ],
+      "outputs": [
+        { "name": "mp4_path", "type": "STRING", "links": null },
+        { "name": "video_url", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": [2] },
+        { "name": "settled_model", "type": "STRING", "links": null }
+      ],
+      "widgets_values": [
+        "kling-4.5",
+        "2D Japanese anime sakuga: samurai draws katana with metallic ring and lightning flash, camera low-angle push-in.",
+        "480p",
+        5,
+        "16:9",
+        true,
+        true,
+        "",
+        "",
+        "",
+        true
+      ]
+    },
+    {
+      "id": 3,
+      "type": "APIMODELSKling45DraftUpgrade",
+      "pos": [1020, 180],
+      "size": [360, 170],
+      "inputs": [
+        { "name": "draft_task_id", "type": "STRING", "link": 2 }
+      ],
+      "outputs": [
+        { "name": "mp4_1080p_path", "type": "STRING", "links": null },
+        { "name": "video_1080p_url", "type": "STRING", "links": null },
+        { "name": "upgrade_task_id", "type": "STRING", "links": null }
+      ],
+      "widgets_values": ["", false, "", true]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "IMAGE"],
+    [2, 2, 2, 3, 0, "STRING"]
+  ],
+  "version": 0.4
+}
